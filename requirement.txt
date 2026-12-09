@@ -1,0 +1,16 @@
+Selecting the folder
+cmd 
+code .
+while we need to go direct the vs code 
+
+# for diffrent page
+
+   <!-- Internal Website Navigation -->
+    <!-- <a href="/page/home.html">Home</a>
+    <hr>
+
+    <a href="/page/contactpage.html">Contact</a>
+    <hr>
+
+    <a href="/page/about.html">About</a>
+    <hr> -->
