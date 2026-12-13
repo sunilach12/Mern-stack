@@ -1,5 +1,5 @@
 body{
-    background-color:rgb(178, 192, 170);
+    background-color:rgba(72, 61, 18, 0.741);
     font-family:Arial,sans-serif;
 }
 
@@ -7,7 +7,7 @@ body{
     width: 400px;
     margin:50px auto;
     padding:25px;
-    background-color: rgba(194, 214, 149, 0.073);
+    background-color:#eff5fe;
     border-radius:12px;
     box-shadow:0 4px 15px rgba(0,0,0,0.1);
 }
