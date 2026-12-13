@@ -3,13 +3,76 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Form</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <div class ="container"> 
     <center> <h1>HTML Form :</h1> </center>
     <form>
-        <label for="fullname">FullName:</label>
-        <input type ="text">
+        <!-- text type -->
+        <label for="fullname">FullName(text):</label>
+        <input type ="text" id ="fullname" name="fullname" placeholder="Enter your name"><br><br>
+        
+        <label for="email">Email(email):</label>
+        <input type ="email" id ="email" name="email" placeholder="Enter your Email"><br><br>
+        
+        <label for="password">Password(password):</label>
+        <input type ="password" id ="password" name="password" placeholder="Enter your Email"><br><br>
+
+        <!-- Number input type  -->
+
+          <label for="age">Mobile Number(numeric):</label>
+        <input type ="number" id ="age" name="age" placeholder="Enter your Age" min ="0"  max="100"><br><br>
+
+         <label for="phonenumber">Mobile Number(numeric):</label>
+        <input type ="number" id ="phonenumber" name="phonenumber" placeholder="Enter your Mobile Number" min="0"><br><br>
+
+         <!-- date type  -->
+
+        <label for="date">DOB(date):</label>
+        <input type ="date" id ="date" name="date" placeholder="Enter Your Date of Birth"><br><br>
+        
+        <!-- Radio selection -->
+        <label>Gender: (radio)</label><br><br>
+        <input type="radio" name="gender" value="male">
+        <label>Male</label><br>
+        <input type="radio" name="gender" value="female">
+        <label>Female</label><br>
+        <input type="radio" name="gender" value="other">
+        <label>Other</label>
+        <br><br>
+
+
+         <!-- Check box  -->
+          <div class="option"> 
+        <label> Select Skills:</label><br>
+        <input type="checkbox" name="skills" value="html">
+        <label>HTML</label><br>
+
+        <input type="checkbox" name="skills" value="css">
+        <label>CSS</label><br>
+
+        <input type="checkbox" name="skills" value="python">
+        <label>Python</label><br>
+
+        <input type="checkbox" name ="skills" value="javascript">
+        <label>Java Scripts</label><br><br>
+        </div>
+
+        <!-- File input -->
+
+        <label>Upload Profile Picture:</label><br> 
+        <input type="file" name="profile accept="image/*" ><br><br>
+
+        <!-- Color Input -->
+
+        <label>Choose Color :</label>
+        <input type="color" name ="favcolor">
+        <br><br>
+            <!-- Submit tag -->
+        <button type="submit">Submit</button>
+        </div>  
     </form>
 </body>
 </html>
