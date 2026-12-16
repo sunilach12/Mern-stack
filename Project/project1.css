@@ -1,0 +1,26 @@
+body{
+    background-color:#e9edf5;
+}
+
+.card{
+    width:300px;
+    background-color:lightblue;
+
+    padding:30px;
+    height:200px;
+    margin:0 auto;
+    border:5px solid #cccccc;
+    border-radius:15px;
+    border-width:2px;
+
+    text-align:center;
+}
+
+button{
+    padding:10px 20px;
+    border:none;
+    background-color:blue;
+    color:white;
+    border:2px  solid rgb(136, 72, 72);
+    border-radius:10px;
+}
